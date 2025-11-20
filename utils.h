@@ -1,0 +1,6 @@
+#ifndef KRESTIKINOLIKI2_UTILS_H
+#define KRESTIKINOLIKI2_UTILS_H
+
+void ClearConsole();
+
+#endif //KRESTIKINOLIKI2_UTILS_H
